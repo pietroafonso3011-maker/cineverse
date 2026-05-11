@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "guildId": "1485094386491723837",
+  "clientId": "1503089623948333297",
+  "provider": "discloud",
+  "apiToken": "eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjE0NDE3ODE3NDYxMzA3NTE2MTgiLCJrZXkiOiI1ZmIwY2JhM2ZiNWZmOWVlODc4ZjY5OGQxMzVlIn0.P7VgFu6bb5TZ7n4YKEVXpTARrK9ZWOsF6qvOWZs-M-c",
+  "defaultAppId": "1770859753358",
+  "providerTokens": {
+    "squarecloud": "",
+    "discloud": "eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjE0NDE3ODE3NDYxMzA3NTE2MTgiLCJrZXkiOiI1ZmIwY2JhM2ZiNWZmOWVlODc4ZjY5OGQxMzVlIn0.P7VgFu6bb5TZ7n4YKEVXpTARrK9ZWOsF6qvOWZs-M-c"
+  },
+  "defaultAppByProvider": {
+    "squarecloud": "",
+    "discloud": "1770859753358"
+  },
+  "adminUserIds": [
+    "1379674492053229610"
+  ],
+  "updatedAt": "2026-02-12T01:42:56.354Z"
+}
